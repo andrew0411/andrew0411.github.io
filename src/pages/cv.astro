@@ -82,6 +82,17 @@ const websiteLabel = profile.website.replace(/^https?:\/\//, '');
     </section>
 
     <section>
+      <h2>Workshops and Tutorials</h2>
+      {profile.workshops.map((e) => (
+        <div class="entry">
+          <div class="row"><strong>{e.org}</strong><span>{e.location}</span></div>
+          <div class="row"><em>{e.role}</em><span>{e.dates}</span></div>
+          {e.lines && <ul>{e.lines.map((l) => <li>{l}</li>)}</ul>}
+        </div>
+      ))}
+    </section>
+
+    <section>
       <h2>Honors and Awards</h2>
       {profile.honors.map((h) => (
         <div class="row item"><span>{h.title}</span><span>{h.date}</span></div>

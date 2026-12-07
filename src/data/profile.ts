@@ -30,7 +30,7 @@ export interface Entry {
 }
 
 export const profile = {
-  lastUpdated: '2026-11-16',
+  lastUpdated: '2026-12-07',
 
   name: 'Jaehwan Lee',
   position: 'Ph.D. Student',
@@ -283,6 +283,19 @@ export const profile = {
       dates: 'Sep 2020 – Sep 2022',
       lines: [
         'Introduction to Machine Learning, Introduction to Financial Engineering, Advanced Data Science, Introduction to Data Science, Advanced Manufacturing Processes, Adventure Design',
+      ],
+    },
+  ] as Entry[],
+
+  // Lectures delivered at external workshops and tutorials (not course TA roles). Attended-only events are not listed.
+  workshops: [
+    {
+      org: 'UW IoT Center, University of Wisconsin–Madison',
+      location: 'Madison, WI, USA',
+      role: 'Instructor, AI/ML Workshops for Industry Professionals',
+      dates: 'May 2026',
+      lines: [
+        'Tutorials on Supervised Learning for Industrial IoT Data. Delivered lecture: Transformer-Based Models for Sensor Time Series',
       ],
     },
   ] as Entry[],
